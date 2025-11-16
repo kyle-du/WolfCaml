@@ -1,0 +1,4 @@
+(executable
+ (public_name wolfcaml)
+ (name main)
+ (libraries wolfcaml lablgtk3))

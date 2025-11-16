@@ -1,0 +1,3 @@
+(test
+ (name main)
+ (libraries wolfcaml ounit2))

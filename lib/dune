@@ -1,0 +1,4 @@
+(library
+ (name wolfcaml)
+ (instrumentation
+  (backend bisect_ppx)))
